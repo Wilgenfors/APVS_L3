@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="APVS_L3/APVS_L3.vcxproj" Id="1784ef0c-125e-4641-acfd-069c1e2e721a" />
+</Solution>
